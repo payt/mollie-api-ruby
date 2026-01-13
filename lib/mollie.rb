@@ -31,6 +31,7 @@ require 'mollie/refund'
 require 'mollie/settlement'
 require 'mollie/subscription'
 require 'mollie/terminal'
+require 'mollie/unmatched_credit_transfer'
 
 require 'mollie/balance/report'
 require 'mollie/balance/transaction'

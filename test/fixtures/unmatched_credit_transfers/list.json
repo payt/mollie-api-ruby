@@ -1,0 +1,33 @@
+{
+  "_embedded": {
+    "unmatched_credit_transfers": [
+      {
+        "resource": "unmatched-credit-transfer",
+        "id": "uct_one",
+        "profileId": "pfl_abcDEFghi",
+        "amount": {
+          "value": "100.00",
+          "currency": "EUR"
+        },
+        "status": "open"
+      },
+      {
+        "resource": "unmatched-credit-transfer",
+        "id": "uct_two",
+        "profileId": "pfl_abcDEFghi",
+        "amount": {
+          "value": "200.00",
+          "currency": "EUR"
+        },
+        "status": "matched"
+      }
+    ]
+  },
+  "count": 2,
+  "_links": {
+    "self": {
+      "href": "https://api.mollie.com/v2/unmatched-credit-transfers",
+      "type": "application/hal+json"
+    }
+  }
+}
