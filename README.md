@@ -15,12 +15,13 @@
 Accepting [iDEAL](https://www.mollie.com/en/payments/ideal), [Bancontact](https://www.mollie.com/en/payments/bancontact), [SOFORT Banking](https://www.mollie.com/en/payments/sofort), [Creditcard](https://www.mollie.com/en/payments/credit-card), [SEPA Bank transfer](https://www.mollie.com/en/payments/bank-transfer), [SEPA Direct debit](https://www.mollie.com/en/payments/direct-debit), [PayPal](https://www.mollie.com/en/payments/paypal), [KBC/CBC Payment Button](https://www.mollie.com/en/payments/kbc-cbc), [Belfius Direct Net](https://www.mollie.com/en/payments/belfius), [paysafecard](https://www.mollie.com/en/payments/paysafecard), [ING Home’Pay](https://www.mollie.com/en/payments/ing-homepay), [Gift cards](https://www.mollie.com/en/payments/gift-cards), [EPS](https://www.mollie.com/en/payments/eps), [Giropay](https://www.mollie.com/en/payments/giropay) and [Apple Pay](https://www.mollie.com/en/payments/apple-pay) online payments without fixed monthly costs or any punishing registration procedures. Just use the Mollie API to receive payments directly on your website or easily refund transactions to your customers.
 
 ## Requirements
+
 To use the Mollie API client, the following things are required:
 
-+ Get yourself a free [Mollie account](https://www.mollie.com/dashboard/signup). No sign up costs.
-+ Create a new [Website profile](https://www.mollie.com/dashboard/settings/profiles) to generate API keys (live and test mode) and setup your webhook.
-+ Now you're ready to use the Mollie API client in test mode.
-+ In order to accept payments in live mode, payment methods must be activated in your account. Follow [a few of steps](https://www.mollie.nl/beheer/diensten), and let us handle the rest.
+- Get yourself a free [Mollie account](https://www.mollie.com/dashboard/signup). No sign up costs.
+- Create a new [Website profile](https://www.mollie.com/dashboard/settings/profiles) to generate API keys (live and test mode) and setup your webhook.
+- Now you're ready to use the Mollie API client in test mode.
+- In order to accept payments in live mode, payment methods must be activated in your account. Follow [a few of steps](https://www.mollie.nl/beheer/diensten), and let us handle the rest.
 
 ## Installation
 
@@ -47,7 +48,7 @@ To successfully receive a payment, these steps should be implemented:
 
 ## Getting started
 
-Require the Mollie API Client. *Not required when used with a Gemfile*
+Require the Mollie API Client. _Not required when used with a Gemfile_
 
 ```ruby
 require 'mollie-api-ruby'
@@ -97,7 +98,7 @@ payment = Mollie::Payment.create(
 )
 ```
 
-**Note**: If you specify an `amount`, you must specify the *correct* number of decimals.
+**Note**: If you specify an `amount`, you must specify the _correct_ number of decimals.
 We strongly recommend sending `value `as a string. Note that even though most currencies
 use two decimals, some use three or none, like `JPY`. All amounts returned in the v2
 API will use this format.
@@ -141,10 +142,10 @@ payments.previous
 
 ## Upgrading
 
-* [Migration from v2.2.x](docs/migration_v2_2_x.md)
-* [Migration from v3.x](docs/migration_v3_x.md)
+- [Migration from v2.2.x](docs/migration_v2_2_x.md)
+- [Migration from v3.x](docs/migration_v3_x.md)
 
-## API documentation ##
+## API documentation
 
 If you wish to learn more about our API, please visit the [Mollie API Documentation](https://docs.mollie.com).
 
@@ -153,23 +154,25 @@ If you wish to learn more about our API, please visit the [Mollie API Documentat
 Want to help us make our API client even better? We take [pull requests](https://github.com/mollie/mollie-api-ruby/pulls?utf8=%E2%9C%93&q=is%3Apr), sure. But how would you like to contribute to a technology oriented organization? Mollie is hiring developers and system engineers. [Check out our vacancies](https://jobs.mollie.com/) or [get in touch](mailto:recruitment@mollie.com).
 
 ## License
+
 [BSD (Berkeley Software Distribution) License](https://opensource.org/licenses/bsd-license.php). Copyright (c) 2014-2018, Mollie B.V.
 
 ## Support
+
 Contact: [www.mollie.com](https://www.mollie.com) — info@mollie.com — +31 20-612 88 55
 
-+ [More information about iDEAL via Mollie](https://www.mollie.com/en/payments/ideal/)
-+ [More information about Credit card via Mollie](https://www.mollie.com/en/payments/credit-card/)
-+ [More information about Apple Pay via Mollie](https://www.mollie.com/en/payments/apple-pay/)
-+ [More information about Bancontact via Mollie](https://www.mollie.com/en/payments/bancontact/)
-+ [More information about SOFORT Banking via Mollie](https://www.mollie.com/en/payments/sofort/)
-+ [More information about SEPA Bank transfer via Mollie](https://www.mollie.com/en/payments/bank-transfer/)
-+ [More information about SEPA Direct debit via Mollie](https://www.mollie.com/en/payments/direct-debit/)
-+ [More information about PayPal via Mollie](https://www.mollie.com/en/payments/paypal/)
-+ [More information about KBC/CBC Payment Button via Mollie](https://www.mollie.com/en/payments/kbc-cbc/)
-+ [More information about Belfius Direct Net via Mollie](https://www.mollie.com/en/payments/belfius)
-+ [More information about paysafecard via Mollie](https://www.mollie.com/en/payments/paysafecard/)
-+ [More information about ING Home’Pay via Mollie](https://www.mollie.com/en/payments/ing-homepay/)
-+ [More information about Gift cards via Mollie](https://www.mollie.com/en/payments/gift-cards)
-+ [More information about EPS via Mollie](https://www.mollie.com/en/payments/eps)
-+ [More information about Giropay via Mollie](https://www.mollie.com/en/payments/giropay)
+- [More information about iDEAL via Mollie](https://www.mollie.com/en/payments/ideal/)
+- [More information about Credit card via Mollie](https://www.mollie.com/en/payments/credit-card/)
+- [More information about Apple Pay via Mollie](https://www.mollie.com/en/payments/apple-pay/)
+- [More information about Bancontact via Mollie](https://www.mollie.com/en/payments/bancontact/)
+- [More information about SOFORT Banking via Mollie](https://www.mollie.com/en/payments/sofort/)
+- [More information about SEPA Bank transfer via Mollie](https://www.mollie.com/en/payments/bank-transfer/)
+- [More information about SEPA Direct debit via Mollie](https://www.mollie.com/en/payments/direct-debit/)
+- [More information about PayPal via Mollie](https://www.mollie.com/en/payments/paypal/)
+- [More information about KBC/CBC Payment Button via Mollie](https://www.mollie.com/en/payments/kbc-cbc/)
+- [More information about Belfius Direct Net via Mollie](https://www.mollie.com/en/payments/belfius)
+- [More information about paysafecard via Mollie](https://www.mollie.com/en/payments/paysafecard/)
+- [More information about ING Home’Pay via Mollie](https://www.mollie.com/en/payments/ing-homepay/)
+- [More information about Gift cards via Mollie](https://www.mollie.com/en/payments/gift-cards)
+- [More information about EPS via Mollie](https://www.mollie.com/en/payments/eps)
+- [More information about Giropay via Mollie](https://www.mollie.com/en/payments/giropay)
