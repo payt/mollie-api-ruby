@@ -1,0 +1,12 @@
+{
+  "resource": "unmatched-credit-transfer-action",
+  "id": "uct-act_xyz789",
+  "unmatchedFundsId": "uct_abcDEFghij123456789",
+  "type": "settle",
+  "status": "pending",
+  "details": {
+    "paymentIds": [
+      "tr_newPaYMentTOKENHere"
+    ]
+  }
+}
