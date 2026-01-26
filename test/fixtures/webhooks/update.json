@@ -1,0 +1,8 @@
+{
+    "name": "Updated payment webhook",
+    "url": "https://webshop.example.org/webhooks/payments-updated",
+    "eventTypes": [
+        "payment.paid",
+        "payment.authorized"
+    ]
+}

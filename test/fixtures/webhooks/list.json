@@ -1,0 +1,31 @@
+{
+    "count": 3,
+    "_embedded": {
+        "webhooks": [
+            {
+                "resource": "webhook",
+                "id": "hook_one"
+            },
+            {
+                "resource": "webhook",
+                "id": "hook_two"
+            },
+            {
+                "resource": "webhook",
+                "id": "hook_three"
+            }
+        ]
+    },
+    "_links": {
+        "self": {
+            "href": "https://api.mollie.com/v2/webhooks?limit=50",
+            "type": "application/hal+json"
+        },
+        "previous": null,
+        "next": null,
+        "documentation": {
+            "href": "https://docs.mollie.com/reference/v2/webhooks-api/list-webhooks",
+            "type": "text/html"
+        }
+    }
+}
