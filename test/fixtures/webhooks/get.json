@@ -1,22 +1,18 @@
 {
-    "resource": "webhook",
-    "id": "hook_7UhSN1zuXS",
-    "name": "Payment webhook",
-    "url": "https://webshop.example.org/webhooks/payments",
-    "eventTypes": [
-        "payment.paid",
-        "payment.failed",
-        "payment.canceled"
-    ],
-    "createdAt": "2024-01-15T10:30:00+00:00",
-    "_links": {
-        "self": {
-            "href": "https://api.mollie.com/v2/webhooks/hook_7UhSN1zuXS",
-            "type": "application/hal+json"
-        },
-        "documentation": {
-            "href": "https://docs.mollie.com/reference/v2/webhooks-api/get-webhook",
-            "type": "text/html"
-        }
+  "resource": "webhook",
+  "id": "hook_7UhSN1zuXS",
+  "name": "Payment webhook",
+  "url": "https://webshop.example.org/webhooks/payments",
+  "eventTypes": ["payment-link.paid"],
+  "createdAt": "2024-01-15T10:30:00+00:00",
+  "_links": {
+    "self": {
+      "href": "https://api.mollie.com/v2/webhooks/hook_7UhSN1zuXS",
+      "type": "application/hal+json"
+    },
+    "documentation": {
+      "href": "https://docs.mollie.com/reference/v2/webhooks-api/get-webhook",
+      "type": "text/html"
     }
+  }
 }

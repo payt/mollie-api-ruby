@@ -1,9 +1,5 @@
 {
-    "name": "Payment webhook",
-    "url": "https://webshop.example.org/webhooks/payments",
-    "eventTypes": [
-        "payment.paid",
-        "payment.failed",
-        "payment.canceled"
-    ]
+  "name": "Payment webhook",
+  "url": "https://webshop.example.org/webhooks/payments",
+  "eventTypes": ["payment-link.paid"]
 }

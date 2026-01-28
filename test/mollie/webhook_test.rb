@@ -17,9 +17,7 @@ module Mollie
         name: "Payment webhook",
         url: "https://webshop.example.org/webhooks/payments",
         event_types: [
-          "payment.paid",
-          "payment.failed",
-          "payment.canceled"
+          "payment-link.paid"
         ]
       )
 
@@ -36,7 +34,7 @@ module Mollie
       assert_equal "hook_7UhSN1zuXS", webhook.id
       assert_equal "Payment webhook", webhook.name
       assert_equal "https://webshop.example.org/webhooks/payments", webhook.url
-      assert_equal ["payment.paid", "payment.failed", "payment.canceled"], webhook.event_types
+      assert_equal ["payment-link.paid"], webhook.event_types
       assert_equal Time.parse("2024-01-15T10:30:00+00:00"), webhook.created_at
     end
 
