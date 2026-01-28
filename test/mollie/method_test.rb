@@ -55,5 +55,16 @@ module Mollie
       assert_equal '2.8', creditcard_pricing.first.variable
       assert_equal 'other', creditcard_pricing.first.fee_region
     end
+
+    def test_enable_method_on_profile
+      stub_request(:post, 'https://api.mollie.com/v2/profiles/me/methods/creditcard')
+        .to_return(status: 200, body: read_fixture('methods/enable.json'), headers: {})
+
+      method = Method.enable('creditcard')
+
+      assert_kind_of Method, method
+      assert_equal 'creditcard', method.id
+      assert_equal 'activated', method.status
+    end
   end
 end

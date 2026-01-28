@@ -71,5 +71,13 @@ module Mollie
         )
       end
     end
+
+    def self.enable(method_id, options = {})
+      profile_id = options.delete(:profile_id) || "me"
+      response = Client.instance.perform_http_call(
+        "POST","profiles/#{profile_id}/methods/#{method_id}", nil, {}, options
+      )
+      Method.new(response)
+    end
   end
 end
